@@ -1,0 +1,12 @@
+[Unit]
+Description=Proxy
+After=network.target
+
+[Service]
+ExecStart=/home/pi/.config/nvm/versions/node/v12.22.12/bin/node /var/www/proxy/proxy.js --ssl --log=40
+Restart=always
+User=root
+Type=simple
+
+[Install]
+WantedBy=multi-user.target

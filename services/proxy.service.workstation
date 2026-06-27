@@ -1,0 +1,12 @@
+[Unit]
+Description=Proxy
+After=network.target
+
+[Service]
+ExecStart=/home/rasmniel/.nvm/versions/node/v18.16.0/bin/node /var/www/proxy/proxy.js --log | bunyan -l warn
+Restart=always
+User=root
+Type=simple
+
+[Install]
+WantedBy=multi-user.target

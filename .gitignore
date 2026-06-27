@@ -1,0 +1,11 @@
+node_modules
+
+.idea
+.hosts
+.env
+.logs
+.blacklist
+
+certs
+dry_certs
+acme_challenge

@@ -1,0 +1,9 @@
+{
+    "name": "certbot-ssl",
+    "version": "1.0.0",
+    "scripts": {
+        "postinstall": "[ ! -f .env ] && cp .env.init .env || exit 0",
+        "start": "sudo $(which node) challenge.js",
+        "certbot": "sudo certbot certonly --manual --manual-auth-hook auth.sh --manual-cleanup-hook cleanup.sh -d domain.tld"
+    }
+}

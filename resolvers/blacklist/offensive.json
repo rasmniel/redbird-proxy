@@ -1,0 +1,33 @@
+[
+    ".git",
+    ".svn",
+    ".subversion",
+    ".env",
+
+    "cgi-bin",
+    "index.php",
+    "<php>",
+    "shell?",
+    "xdebug_session_start",
+    "phpunit",
+
+    "pma",
+    "phpmyadmin",
+    "sqladmin",
+    "webadmin",
+    "dbadmin",
+    "mysql",
+    "sqlite",
+    "websql",
+    "webdb",
+
+    "boaform",
+    "solr",
+    "org.apache",
+    "java.lang",
+    "confluence",
+
+    "wp-login",
+    "wp-content",
+    "wp-includes"
+]

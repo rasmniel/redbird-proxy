@@ -1,0 +1,18 @@
+{
+    "name": "redbird-proxy",
+    "version": "1.0.0",
+    "description": "Reverse proxy server using redbird.",
+    "scripts": {
+        "postinstall": "echo \"@ NOTE: Comment line 288 in: node_modules/le-store-certbot/index.js\"",
+        "start": "node proxy.js",
+        "build": "exit 0",
+        "ssl": "sudo NODE_ENV=development $(which node) proxy.js --ssl --log",
+        "dev": "NODE_ENV=development npx nodemon proxy.js --log",
+        "live": "sudo $(which node) proxy.js --ssl"
+    },
+    "dependencies": {
+        "dotenv": "^16.0.3",
+        "express": "^4.17.1",
+        "redbird": "^0.10.0"
+    }
+}
